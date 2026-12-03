@@ -1,0 +1,6 @@
+{
+  "name": "Meridian — Student Decision-Support Platform",
+  "description": "A structured educational and career decision-support platform guiding students step by step from stream selection and study plans to skills, projects, hackathons, internships, and their first job.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
